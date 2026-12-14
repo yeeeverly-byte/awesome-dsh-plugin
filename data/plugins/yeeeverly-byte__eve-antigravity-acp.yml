@@ -1,0 +1,7 @@
+url: https://github.com/yeeeverly-byte/eve-antigravity-acp
+name: yeeeverly-byte/eve-antigravity-acp
+category: model
+description:
+  en: 'Connects DSH to the official Antigravity CLI over ACP. This fork of AlaIchhe/dsh-antigravity-acp adds a local MCP diagnostic for parallel tool calls, session isolation, stale token rejection and reconnection without model requests.'
+  zh: '通过 ACP 接入官方 Antigravity CLI。基于 AlaIchhe/dsh-antigravity-acp 的分支，新增无需请求模型的本地 MCP 自检，验证并发工具调用、会话隔离、旧凭据拒绝与重连。'
+tarball: https://github.com/yeeeverly-byte/eve-antigravity-acp/releases/download/v2.0.2-eve.2/eve-antigravity-acp-2.0.2-eve.2.tgz
